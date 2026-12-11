@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/udaysingh07707/dsa-practice/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/udaysingh07707/dsa-practice/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/udaysingh07707/dsa-practice/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/udaysingh07707/dsa-practice/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/udaysingh07707/dsa-practice/tree/master/0018-4sum) |
@@ -269,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/udaysingh07707/dsa-practice/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/udaysingh07707/dsa-practice/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/udaysingh07707/dsa-practice/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/udaysingh07707/dsa-practice/tree/master/0019-remove-nth-node-from-end-of-list) |
@@ -361,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/udaysingh07707/dsa-practice/tree/master/0011-container-with-most-water) |
 | [0179-largest-number](https://github.com/udaysingh07707/dsa-practice/tree/master/0179-largest-number) |
 | [0334-increasing-triplet-subsequence](https://github.com/udaysingh07707/dsa-practice/tree/master/0334-increasing-triplet-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/udaysingh07707/dsa-practice/tree/master/0410-split-array-largest-sum) |
